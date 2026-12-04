@@ -1,1 +1,1 @@
-This page collects my past work, current projects, and what's coming next. I'm gradually adding selected earlier projects here too.
+This page collects my past work, current projects, and what's coming next. Earlier projects will be added over time.
